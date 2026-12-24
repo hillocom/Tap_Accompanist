@@ -1,4 +1,4 @@
-<div align="center"> <img src="favicon.png" width="128"><div>
+<div align="center"> <img src="favicon.png" width="128"></div>
 <h1 align="center"> Tap Accompanist </h1>
 
 **Tap Accompaniment Player for Standard MIDI Files (SMF)**  
